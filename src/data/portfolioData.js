@@ -95,7 +95,7 @@ export const certifications = [
 
 export const contacts = [
   { label: 'Email', value: 'your-email@example.com', icon: 'mail' },
-  { label: 'Phone', value: '+94 7X XXX XXXX', icon: 'phone' },
+  { label: 'Phone', value: '0718943262', icon: 'phone' },
   { label: 'GitHub', value: 'github.com/your-handle', icon: 'github' },
   { label: 'LinkedIn', value: 'linkedin.com/in/your-handle', icon: 'linkedin' },
 ]
