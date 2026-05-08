@@ -42,11 +42,11 @@ const Hero = ({ profile }) => (
       <div className="relative">
         <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-cyan-500/20 via-slate-900/40 to-slate-900/10 blur-2xl" />
         <div className="relative space-y-6 rounded-3xl border border-[color:var(--panel-border)] bg-[color:var(--panel-soft)] p-8">
-          <div className="overflow-hidden rounded-3xl border border-[color:var(--accent-border)] bg-[color:var(--accent-soft)]">
+          <div className="flex justify-center overflow-hidden rounded-3xl border border-[color:var(--accent-border)] bg-[color:var(--accent-soft)]">
             <img
-              src="/images/profile.jpg"
+              src="/images/IMG-20221125-WA0016.jpg"
               alt="Ashen S Maduranga"
-              className="h-72 w-full object-cover"
+              className="h-auto w-full max-h-48 max-w-[220px] object-contain md:max-h-44 md:max-w-[200px]"
             />
           </div>
           <div className="flex items-center gap-3 text-sm font-semibold text-[color:var(--ink)]">
