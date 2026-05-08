@@ -94,8 +94,23 @@ export const certifications = [
 ]
 
 export const contacts = [
-  { label: 'Email', value: 'your-email@example.com', icon: 'mail' },
-  { label: 'Phone', value: '0718943262', icon: 'phone' },
-  { label: 'GitHub', value: 'github.com/your-handle', icon: 'github' },
-  { label: 'LinkedIn', value: 'linkedin.com/in/your-handle', icon: 'linkedin' },
+  {
+    label: 'Email',
+    value: 'maduranga7395@gmail.com',
+    href: 'mailto:maduranga7395@gmail.com',
+    icon: 'mail',
+  },
+  { label: 'Phone', value: '0718943262', href: 'tel:0718943262', icon: 'phone' },
+  {
+    label: 'GitHub',
+    value: 'github.com/Madure608',
+    href: 'https://github.com/Madure608',
+    icon: 'github',
+  },
+  {
+    label: 'LinkedIn',
+    value: 'linkedin.com/in/ashen-maduranga-44a9a8342',
+    href: 'https://www.linkedin.com/in/ashen-maduranga-44a9a8342/',
+    icon: 'linkedin',
+  },
 ]

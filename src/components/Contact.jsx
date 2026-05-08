@@ -16,16 +16,24 @@ const Contact = () => (
             <p className="text-xs uppercase tracking-[0.3em] text-[color:var(--muted)]">
               {item.label}
             </p>
-            <p className="mt-2 text-sm text-[color:var(--muted)]">
-              {item.value}
-            </p>
+            {item.href ? (
+              <a
+                className="mt-2 inline-flex text-sm text-[color:var(--muted)] transition hover:text-[color:var(--accent)]"
+                href={item.href}
+                target={item.href.startsWith('http') ? '_blank' : undefined}
+                rel={item.href.startsWith('http') ? 'noreferrer' : undefined}
+              >
+                {item.value}
+              </a>
+            ) : (
+              <p className="mt-2 text-sm text-[color:var(--muted)]">
+                {item.value}
+              </p>
+            )}
           </div>
         </div>
       ))}
     </div>
-    <p className="mt-6 text-xs text-[color:var(--muted)]">
-      Replace the placeholder contact values with your real details.
-    </p>
   </section>
 )
 
