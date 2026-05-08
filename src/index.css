@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg: #f6f8fb;
+  --panel: #ffffff;
+  --panel-soft: rgba(255, 255, 255, 0.8);
+  --panel-border: rgba(15, 23, 42, 0.12);
+  --ink: #0f172a;
+  --muted: #475569;
+  --accent: #0ea5e9;
+  --accent-strong: #22d3ee;
+  --accent-soft: rgba(14, 165, 233, 0.12);
+  --accent-border: rgba(14, 165, 233, 0.4);
+  --chip: rgba(15, 23, 42, 0.06);
+  --chip-border: rgba(15, 23, 42, 0.12);
+  --grid: rgba(15, 23, 42, 0.08);
+  font-family: 'Cascadia Code', 'Segoe UI Variable', 'Trebuchet MS', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: #05070d;
+  --panel: #0b1220;
+  --panel-soft: rgba(12, 18, 32, 0.7);
+  --panel-border: rgba(148, 163, 184, 0.2);
+  --ink: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #22d3ee;
+  --accent-strong: #38bdf8;
+  --accent-soft: rgba(34, 211, 238, 0.12);
+  --accent-border: rgba(34, 211, 238, 0.4);
+  --chip: rgba(15, 23, 42, 0.7);
+  --chip-border: rgba(148, 163, 184, 0.2);
+  --grid: rgba(148, 163, 184, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, var(--accent-soft), transparent 45%),
+    radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.12), transparent 40%),
+    var(--bg);
+  color: var(--ink);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.section {
+  scroll-margin-top: 96px;
+}
+
+.bg-grid {
+  background-image: linear-gradient(
+      var(--grid) 1px,
+      transparent 1px
+    ),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 60px 60px;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.typing {
+  display: inline-block;
+  max-width: 32ch;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid var(--accent);
+  animation: typing 4s steps(32) infinite alternate, blink 0.9s step-end infinite;
+}
+
+.skill-track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--panel);
+  overflow: hidden;
+  border: 1px solid var(--panel-border);
+}
+
+.skill-fill {
+  height: 100%;
+  width: 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-strong));
+  animation: fill 1.8s ease forwards;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+@keyframes fill {
+  from {
+    width: 0;
+  }
+  to {
+    width: var(--value);
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    scroll-margin-top: 80px;
+  }
+}
